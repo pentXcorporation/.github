@@ -1,5 +1,5 @@
 
-<h1 align="center">🌐 Pent X Corporation</h1>
+<h1 align="center">🌐 Pent X Software Solutions</h1>
 <p align="center">
   <a href="https://pentxlabs.vercel.app">
     <img src="https://img.shields.io/badge/🌍_Website-pentxlabs.vercel.app-brightgreen?style=for-the-badge" />
@@ -14,9 +14,9 @@
 
 ---
 
-## 📖 About Pent X Corporation
+## 📖 About Pent X Software Software
 
-Formed in Sri Lanka, **Pent X Corporation** is a forward-thinking technology firm dedicated to crafting innovative software, digital experiences, and creative solutions that drive impact.
+Formed in Sri Lanka, **Pent X Software Solution** is a forward-thinking technology firm dedicated to crafting innovative software, digital experiences, and creative solutions that drive impact.
 
 We focus on:
 - 🖥️ User-Centric Web & Mobile Experiences  
@@ -94,5 +94,5 @@ We welcome collaboration, contributions, and ideas:
 ---
 
 <p align="center">
-   <em>© 2025 Pent X Corporation. All Rights Reserved.</em>
+   <em>© 2025 Pent X Software Solutions. All Rights Reserved.</em>
 </p>
